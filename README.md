@@ -1,5 +1,7 @@
 # dive.wheretospot.com
 
+> **Parked (2026-11-26).** The project is on hold. dive.wheretospot.com shows a "coming soon" page from Cloudflare (`parked/`, Worker `dive`). The PHP app below ran on cPanel with sample data only; rebuild it on Cloudflare (Workers + D1) when the project restarts.
+
 Where To Spot · Dive: an independent guide to freediving in Dahab, Egypt. It lists every school, freelance instructor and coach, compared by price, depth, language and spot, and adds live sea conditions and interactive spot pages.
 
 Plain PHP 8 + SQLite, no framework and no build step. Runs on the same Namecheap cPanel as shop.wheretospot.com.

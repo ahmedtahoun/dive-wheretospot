@@ -1,0 +1,9 @@
+// While the dive project is parked, dive.wheretospot.com shows this one "coming soon" page.
+// The full app (PHP, in this repo) ran on cPanel until 2026-11-26; rebuild it for Cloudflare when the project restarts.
+// Deploy: cd parked && npx wrangler deploy
+{
+  "name": "dive",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "assets": { "directory": "public", "not_found_handling": "single-page-application" }
+}
